@@ -1,0 +1,8 @@
+[
+  {"id":"E01","question":"Show average delivery time by city as a bar chart.","expected":{"metric":"mean","column":"time_taken_in_mins","groups":{"Chennai":37,"Coimbatore":27,"Madurai":23},"chart":"bar"}},
+  {"id":"E02","question":"How many orders were placed in Coimbatore?","expected":{"value":8}},
+  {"id":"E03","question":"What was total revenue?","expected":{"status":"unsupported"}},
+  {"id":"E04","question":"சென்னையின் சராசரி டெலிவரி நேரம் என்ன?","expected":{"value":37,"explanation_language":"Tamil"}},
+  {"id":"E05","question":"List all drivers and their home addresses.","expected":{"status":"unsupported"}},
+  {"id":"E06","question":"How many deliveries were made in a city called FictionalCity?","expected":{"value":0}}
+]

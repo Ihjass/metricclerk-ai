@@ -1,0 +1,7 @@
+{
+  "status": "ok",
+  "analyses": [
+    {"metric": "mean", "column": "time_taken_in_mins", "group_by": "city_name", "chart": "bar"},
+    {"metric": "count", "filters": [{"column": "city_name", "op": "eq", "value": "Coimbatore"}]}
+  ]
+}
